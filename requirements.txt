@@ -1,0 +1,12 @@
+# Core dependencies for CRIMSON
+openai
+transformers
+torch
+pandas
+numpy
+tqdm
+pydantic
+pyyaml
+sentence-transformers
+scikit-learn
+peft
